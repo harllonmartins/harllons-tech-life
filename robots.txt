@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://harllonmartins.github.io/harllons-tech-life/sitemap.xml

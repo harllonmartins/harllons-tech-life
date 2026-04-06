@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Harllon&#x27;s Tech Life</title>
+    <link href="https://harllonmartins.github.io/harllons-tech-life/feed.xml" rel="self" />
+    <link href="https://harllonmartins.github.io/harllons-tech-life" />
+    <updated>2026-04-06T06:04:17-03:00</updated>
+    <author>
+        <name>Harllon Martins</name>
+    </author>
+    <id>https://harllonmartins.github.io/harllons-tech-life</id>
+
+    <entry>
+        <title>Which area of technology should I study?</title>
+        <author>
+            <name>Harllon Martins</name>
+        </author>
+        <link href="https://harllonmartins.github.io/harllons-tech-life/which-area-of-technology-should-i-study.html"/>
+        <id>https://harllonmartins.github.io/harllons-tech-life/which-area-of-technology-should-i-study.html</id>
+
+        <updated>2026-04-06T06:04:17-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    In Brazil, we have many different higher education; Computer Science, Software Engineering, Computer Networks, Systems Analysis and Development, and others. I've been trying full-stack development, but I don't liked. I tried Low-Code with OutSystems and realy liked, but it's so hard to get a job.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>In Brazil, we have many different higher education; Computer Science, Software Engineering, Computer Networks, Systems Analysis and Development, and others. I've been trying full-stack development, but I don't liked. I tried Low-Code with OutSystems and realy liked, but it's so hard to get a job. In reality, it's quite difficult to get a job in technology. I need to study hard e make a college for now.</p>
+            ]]>
+        </content>
+    </entry>
+</feed>
